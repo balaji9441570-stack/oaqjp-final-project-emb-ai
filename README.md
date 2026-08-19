@@ -1,8 +1,8 @@
-# Emotion Detection Application
+# Final Project
 
 ## Project Name
 
-Emotion Detection Application using Watson NLP
+Final Project - Emotion Detection Application using Watson NLP
 
 ## Project Overview
 
@@ -23,7 +23,7 @@ The main function of this project is:
 
 `emotion_detector(text_to_analyze)`
 
-It accepts text as input and sends it to the Watson NLP emotion prediction service.
+It accepts text as input and sends the text to the Watson NLP emotion prediction service.
 
 ## How It Works
 
